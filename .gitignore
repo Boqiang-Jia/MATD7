@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+*.pt
+*.log
+*.pid
+.training.lock
+.launcher.lock
+.monitor.lock
